@@ -1,0 +1,53 @@
+# Environment variables (contains secrets)
+.env
+python_example/.env
+nextjs_example/.env.local
+
+# MCP token cache (contains OAuth tokens)
+.mcp_token_cache.json
+python_example/.mcp_token_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Azure AI Foundry temporary files
+*.agent.yaml~
+
+# Cloned repositories (no longer in project)
+vscode/
+vscode-copilot-chat-main/
